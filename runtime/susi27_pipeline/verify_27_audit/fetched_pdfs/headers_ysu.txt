@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Wed, 10 Jun 2026 03:01:31 GMT
+Server: Apache
+Set-Cookie: WMONID=PtkgF2QHHf5; Expires=Thu, 10-Jun-2027 12:01:31 GMT; Path=/
+Set-Cookie: JSESSIONID=4A3AE6DE5C593F10C1B60A8AFCA64A83.tomcat2; Path=/; Secure; HttpOnly
+Content-Disposition: attachment; filename="2027%ED%95%99%EB%85%84%EB%8F%84%2B%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%2B%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EC%98%81%EC%82%B0%EB%8C%80.pdf";
+Content-Type: application/download;
+Transfer-Encoding: chunked
+
