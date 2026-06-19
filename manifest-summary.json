@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-06-19T14:06:07.952661+00:00",
+  "generated_at": "2026-06-19T14:19:15.637633+00:00",
   "counts": {
     "audit_report": 1,
     "pdf": 113,
-    "prompt": 1,
+    "prompt": 2,
     "source_text": 85
   },
-  "total_bytes": 926257581
+  "total_bytes": 926264535
 }

@@ -197,4 +197,5 @@
 {"type": "source_text", "school": "한양대학교", "path": "source_texts_clean/한양대학교.txt", "bytes": 465272, "sha256": "4c152357bf1964cb3536546300f10bdba2b53ddcff96e3cec93163483d76ec8a"}
 {"type": "source_text", "school": "호서대학교", "path": "source_texts_clean/호서대학교.txt", "bytes": 290335, "sha256": "4c1b34c8ed1bd56439504208923eccc6d56bd91373de063fe4d6b96e8f5658da"}
 {"type": "prompt", "school": null, "path": "prompts/claude-athletic-only-final-audit-prompt-20260619.md", "bytes": 7064, "sha256": "552b4bd950cd70d351bb82acad40584a92000aa187b71ea05d484e1569c106ef"}
+{"type": "prompt", "school": null, "path": "prompts/miho-test-susi27-athletic-audit-handoff-20260619.md", "bytes": 6954, "sha256": "5ebe28de8dbdede871563009cb3e3c3dad2338cdd8c4a09309204e7fca9a7f49"}
 {"type": "audit_report", "school": null, "path": "audit_reports/current-verification-state-20260619.md", "bytes": 4634, "sha256": "5b71b1ed08df44134ccbac068768f9c775e9e0e935ad4782548099a9a539850d"}
