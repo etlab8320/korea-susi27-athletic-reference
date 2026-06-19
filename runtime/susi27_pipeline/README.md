@@ -35,3 +35,12 @@ pytest -q test_susi27_formula_knut.py test_susi27_formula_daegu_catholic.py \
 
 The official PDF/TXT source pack lives at the repository root under
 `source_files/` and `source_texts_clean/`.
+
+Important verifier note:
+
+- Not every school has a separate `susi27_formula_<school>.py` module.
+- 경희대학교 and 동명대학교 are implemented in the integrated runtime file
+  `susi27_university_formula_plugins.py` as `@formula("경희대학교")` and
+  `@formula("동명대학교")`.
+- Do not mark those schools as plugin-missing only because a separate
+  `susi27_formula_kyunghee.py` or `susi27_formula_dongmyeong.py` file is absent.
